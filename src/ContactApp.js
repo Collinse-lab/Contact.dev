@@ -36,7 +36,7 @@ function ContactList({ contacts, filterText, inContactListOnly }) {
       
       return true;
     })
-    // Sort contacts alphabetically by name
+    // Sort contacts alphabetically by name.
     .sort((a, b) => a.name.localeCompare(b.name));
 
   return (
