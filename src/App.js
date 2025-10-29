@@ -29,14 +29,12 @@ function ContactList({ contacts, filterText, inContactListOnly }) {
         return false;
       }
       
-      // Filter by availability if checkbox is checked
       if (inContactListOnly && !contact.available) {
         return false;
       }
       
       return true;
     })
-    // Sort contacts alphabetically by name
     .sort((a, b) => a.name.localeCompare(b.name));
 
   return (
